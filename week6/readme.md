@@ -9,7 +9,7 @@
     - <https://srv027.dyn.oulu.net/viikko6/docker_stats.png>
 
 (Tehtävä A) Konttia pääsee käyttämään reverse proxyn kautta osoitteessa http://omaip-osoite/salainenhakukone
--  Searxng is available at <https://srv027.dyn.oulu.net/salainenhakukone/>
+-  Searxng is available at <http://128.214.252.207/salainenhakukone/>
 
 (Tehtävä B) Palvelimen (suojaamaton) web-sivu löytyy nimipalvelusta osoitteesta http://srvXXX.dyn.oulu.net
 - <http://srv027.dyn.oulu.net/>
