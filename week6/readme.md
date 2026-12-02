@@ -4,9 +4,9 @@
 
 ## tehtävät
 - (Tehtävä A) Docker asennettu ja Searxng-sovellus näkyy kuvaruutukaappauksissa
-    Screenshots are in this github and 
-    <https://srv027.dyn.oulu.net/viikko6/docker_ps.png>
-    <https://srv027.dyn.oulu.net/viikko6/docker_stats.png>
+    - Screenshots are in this github and 
+    - <https://srv027.dyn.oulu.net/viikko6/docker_ps.png>
+    - <https://srv027.dyn.oulu.net/viikko6/docker_stats.png>
 
 (Tehtävä A) Konttia pääsee käyttämään reverse proxyn kautta osoitteessa http://omaip-osoite/salainenhakukone
 -  Searxng is available at <https://srv027.dyn.oulu.net/salainenhakukone/>
